@@ -24,3 +24,4 @@ I have the first set of variables because I haven't switched all my mixins over 
 $fonts-path: '../fonts';
 ```
 
+This specifies the directory where any local font files are.
